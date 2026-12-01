@@ -1,6 +1,10 @@
 # Claude Code
 .claude/
 
+# Split-generation files (kept locally, not published)
+data/dms-sls_split_region/make_split.py
+data/dms-sls_split_region/split_manifest.json
+
 # Python
 __pycache__/
 *.py[cod]
