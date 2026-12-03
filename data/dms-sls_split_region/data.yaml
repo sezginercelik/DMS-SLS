@@ -1,0 +1,7 @@
+# YOLO segmentation config; paths are relative to this file
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: land
+  1: ship

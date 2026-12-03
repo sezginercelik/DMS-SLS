@@ -1,9 +1,11 @@
 # Claude Code
 .claude/
 
-# Split-generation files (kept locally, not published)
-data/dms-sls_split_region/make_split.py
-data/dms-sls_split_region/split_manifest.json
+# Working copy the published split was built from (kept locally, not published)
+data/dms-sls_scene_split/
+
+# YOLO label caches
+*.cache
 
 # Python
 __pycache__/
